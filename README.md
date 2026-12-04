@@ -88,30 +88,75 @@ The frontend communicates with the Flask backend using Axios. The backend handle
 ## 4. Project Folder Structure
 
 ```text
+
 boutique-ecommerce/
 │
 ├── frontend/
 │   ├── public/
+│   │   ├── favicon.svg
+│   │   └── icons.svg
+│   │
 │   ├── src/
 │   │   ├── assets/
+│   │   │   ├── hero.png
+│   │   │   ├── react.svg
+│   │   │   └── vite.svg
+│   │   │
 │   │   ├── components/
-│   │   ├── pages/
 │   │   ├── context/
+│   │   │   ├── AuthContext.jsx
+│   │   │   └── CartContext.jsx
+│   │   │
+│   │   ├── pages/
+│   │   │   ├── AdminDashboard.jsx
+│   │   │   ├── AdminProducts.jsx
+│   │   │   ├── Cart.jsx
+│   │   │   ├── Checkout.jsx
+│   │   │   ├── CustomerDashboard.jsx
+│   │   │   ├── Login.jsx
+│   │   │   ├── OrderConfirmation.jsx
+│   │   │   ├── Orders.jsx
+│   │   │   ├── ProductDetails.jsx
+│   │   │   ├── Products.jsx
+│   │   │   ├── Profile.jsx
+│   │   │   └── Register.jsx
+│   │   │
 │   │   ├── services/
+│   │   │   ├── api.js
+│   │   │   └── productImages.js
+│   │   │
 │   │   ├── App.jsx
 │   │   ├── App.css
+│   │   ├── index.css
 │   │   └── main.jsx
-│   └── package.json
+│   │
+│   ├── .gitignore
+│   ├── eslint.config.js
+│   ├── index.html
+│   ├── package.json
+│   ├── package-lock.json
+│   └── vite.config.js
 │
 ├── backend/
-│   ├── routes/
 │   ├── models/
-│   ├── services/
+│   │   ├── cart.py
+│   │   ├── order.py
+│   │   ├── password_reset.py
+│   │   ├── product.py
+│   │   └── user.py
+│   │
+│   ├── routes/
+│   │   ├── auth.py
+│   │   ├── cart.py
+│   │   ├── dashboard.py
+│   │   ├── orders.py
+│   │   └── products.py
+│   │
 │   ├── app.py
 │   ├── config.py
+│   ├── create_admin.py
 │   ├── extensions.py
-│   ├── requirements.txt
-│   └── .env
+│   └── requirements.txt
 │
 ├── database/
 │   └── schema.sql
@@ -125,11 +170,12 @@ boutique-ecommerce/
 │   ├── ai-output-review.md
 │   ├── original-master-prompt.md
 │   ├── test-cases.md
-│   └── known-limitations.md
+│   ├── known-limitations.md
+│   └── traceability-matrix.md
 │
-├── venv/
 ├── .gitignore
 └── README.md
+
 ```
 
 The `venv` directory is local development configuration and must not be uploaded to GitHub.
@@ -396,8 +442,7 @@ Possible future enhancements include:
 
 **Submission Date:** 5 December 2026.
 
-**Repository:** To be added after the GitHub repository is created.
-
+Repository: [ELEGANCE Boutique E-commerce](https://github.com/susmithaarumugam05-ai/boutique-ecommerce)
 ---
 
 This project demonstrates the development of a full-stack boutique e-commerce application using React, Flask and MySQL, with a focus on business requirements, validation, authentication, inventory management, order processing and independent testing.
